@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ARABIC SPEAK</string>
+    <string name="tagline">Belajar Bahasa Arab, Berani Bicara!</string>
+
+    <!-- Validasi dan Auth -->
+    <string name="error_wajib_diisi">Kolom ini wajib diisi</string>
+    <string name="error_email_tidak_valid">Format email tidak valid</string>
+    <string name="error_password_salah">Email atau password salah</string>
+    <string name="error_password_tidak_sama">Password dan konfirmasi tidak sama</string>
+    <string name="error_email_terdaftar">Email sudah terdaftar</string>
+    <string name="error_kelas_tidak_valid">Pilih kelas antara 1 sampai 6</string>
+    <string name="error_pin_tidak_valid">PIN orang tua harus 4 angka</string>
+
+    <!-- Umpan balik latihan pengucapan -->
+    <string name="umpan_hebat">Hebat! Kata yang kamu ucapkan terdengar sesuai.</string>
+    <string name="umpan_bagus">Bagus! Kata terdengar hampir sama. Coba sekali lagi supaya lebih jelas.</string>
+    <string name="umpan_hampir">Hampir! Dengarkan lagi, lalu coba sekali lagi.</string>
+    <string name="saran_bagus">Pertahankan ya! Kamu semakin lancar.</string>
+    <string name="saran_dengarkan">Saran: dengarkan contoh pelan-pelan.</string>
+    <string name="saran_guru">Sudah beberapa kali mencoba. Yuk belajar bersama guru atau orang tua.</string>
+    <string name="catatan_batasan">Aplikasi membantu berlatih. Untuk bacaan yang benar, tetap belajar bersama guru.</string>
+
+    <!-- Status Speech & Audio -->
+    <string name="status_siap">Tekan dan bicara</string>
+    <string name="status_mendengar">Aku mendengarkan…</string>
+    <string name="error_suara_tidak_terdengar">Suaranya belum terdengar, coba lagi ya!</string>
+    <string name="error_tidak_ada_internet">Pengenalan suara butuh internet. Periksa koneksi, lalu coba lagi.</string>
+    <string name="error_izin_mikrofon">Izin mikrofon diperlukan untuk latihan pengucapan.</string>
+    <string name="error_bahasa_arab_tidak_tersedia">Bahasa Arab untuk pengenalan suara belum tersedia di HP ini.</string>
+    <string name="error_audio_belum_tersedia">Audio bahasa Arab belum tersedia di perangkat ini.</string>
+</resources>

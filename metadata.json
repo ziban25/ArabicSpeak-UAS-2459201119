@@ -1,0 +1,6 @@
+{
+  "name": "ARABIC SPEAK",
+  "description": "Aplikasi belajar huruf hijaiyah, kosakata bahasa Arab, latihan pengucapan, kuis interaktif, dan pemantauan progres anak SD dengan Panel Orang Tua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
